@@ -1,0 +1,9 @@
+invoice_id,vendor,department,currency,amount
+AC-101,Acme Corp,Marketing,USD,5000
+IN-201,Initech,IT,USD,1000
+GL-301,Globex Inc,HR,USD,15000
+LS-401,Lotus Supplies,IT,INR,50000
+LS-402,Lotus Supplies,IT,INR,35000
+AC-102,Acme Corp,IT,USD,250
+AC-102,Acme Corp,IT,USD,250
+GL-302,Globex Inc,Marketing,USD,90

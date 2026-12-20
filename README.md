@@ -1,5 +1,7 @@
 # Invoice Auditor
 
+[Use Invoice Auditor for free on Agensi](https://www.agensi.io/skills/invoice-auditor-for-vendor-duplicate-and-budget-checks)
+
 Screen CSV or JSON invoices against vendor approvals, department budgets and review limits. Each row gets a **PASS** or **REVIEW**, the reasons for any exception and a projected balance. The Python script runs locally with no external packages, API keys or network calls.
 
 ![Sample audit showing budget checks and duplicate detection](demo.gif)
